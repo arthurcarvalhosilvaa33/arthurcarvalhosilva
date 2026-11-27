@@ -1,4 +1,4 @@
-# # Arthur Carvalho
+# Arthur Carvalho
 
 ### Systems Development Student | Aspiring Software Developer
 
